@@ -1,0 +1,5 @@
+google-key.json
+google-key.json.json
+.env.local
+node_modules/
+.next/
